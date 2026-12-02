@@ -9,8 +9,8 @@ Description: 豪 hao
 Support: https://hao1265693413-arch.github.io/
 Icon: https://hao1265693413-arch.github.io/CydiaIcon.png
 MD5Sum:
- ce26ac65af7ba4034a3befa4cccce12a  5958 Packages
- ca616fa7efb4b93127d97c74a2acac25  2888 Packages.gz
+ 10bb65b0e14c5657c5b987ea3b983655  5130 Packages
+ 60bcfa9035312c6c6997e2cf18e2cdc1  2514 Packages.gz
 SHA256:
- 4204e75957fb673454d51965f074493bb5b0d73046e7a8e9a7a181e4fc727f38  5958 Packages
- 5300feba653d4a24f3bcf0bb8e39763a48a20fdac2262725e0d2d5f5ecf1456b  2888 Packages.gz
+ daaaaf9af6d028c0f6db768b1236aea9bb2c2c27aef34470d7bc3633d4068c8e  5130 Packages
+ f119f2e7898ba99ce198bac1af2c9869265f16ca14b885d1022f783431f87168  2514 Packages.gz
