@@ -84,6 +84,23 @@ Description: 游戏中显示时间和本机电量，可调透明度、游戏内�
 Name: 豪の游戏助手
 Author: AHao
 
+Package: com.wkk.glasssuitex
+Architecture: iphoneos-arm64e
+Version: 1.1-1-arm64e
+Maintainer: wkk
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.wkk.glasssuitex_1.1-1-arm64e_iphoneos-arm64e.deb
+Size: 387196
+MD5sum: 0856bcbb68a545107bdd4467678ad2a8
+SHA1: 828dbdfc28a995c527ce4e89bd2ddefaac14bd3c
+SHA256: 68f9711010b902e975860f8b0e1a4093bb4ed3c4486c5ab8d7288d3a4669e800
+SHA512: 2ba8ae8ed5c276bb6f4727be55c6bca4ad3b0eca2b1ea0a20e2a4c3ca1f2ac6bbe2b98f4b98048a38154356573cbf27cf0556f39a92c86f1cde92c80dddfeb72
+Section: 插件
+Description: wkk 卖 20 的液态弹窗，只去授权；本版修复设置页面无法保存（libroot 的 /var/jb 路径兼容）。
+Name: GlassSuiteX（免授权·修复保存）
+Author: wkk
+
 Package: com.axs.ios16dao
 Architecture: iphoneos-arm64
 Version: 5.2.0-205
